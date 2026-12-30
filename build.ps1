@@ -141,7 +141,7 @@ $viz = @'
 $body = @"
 <section class="hero"><div class="reel" aria-hidden="true">$reel</div><canvas aria-hidden="true"></canvas>
 <div class="wrap split"><div>
-<div class="proof"><div class="faces">$faces</div><div><b>1,150+ installations</b>photographed, numbered and dated</div></div>
+<div class="proof"><div class="faces">$faces</div><div><b>1,150+ installations</b>see our dated milestone photos</div></div>
 <h1>Hard water stops <span class="sea">at your gate.</span></h1>
 <p class="lead">Alkara salt-free water softeners, installed across Tamil Nadu by Indira Viruma. No salt. No power. No wasted water.</p>
 <div class="btns"><a class="btn" href="#demo">Book a free demo</a><a class="btn glass" href="#proof">See real installations</a></div></div>
